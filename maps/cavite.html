@@ -63,7 +63,7 @@ label.op{display:flex;align-items:center;gap:10px;font-size:14px;margin-top:8px}
 <div><b>45%</b><span>of new built-up was cropland</span></div>
 <div><b>+1,580 ha</b><span>new built-up, General Trias</span></div>
 </div>
-<p class="small">Landsat 5/7/8/9 dry-season composites classified with random forest in Google Earth Engine; labels from ESA WorldCover 2021 at pixels unchanged in the JRC GHSL record; built-up treated as irreversible. Portfolio study, not an official land use map. Boundaries: PSA–NAMRIA. Basemap © OpenStreetMap contributors © CARTO.</p>
+<p class="small">Landsat 5/7/8/9 dry-season composites classified with random forest in Google Earth Engine; labels from ESA WorldCover 2021 at pixels unchanged in the JRC GHSL record; built-up treated as irreversible. Portfolio study, not an official land use map. Boundaries: PSA–NAMRIA. Basemap © Esri, HERE, Garmin, © OpenStreetMap contributors.</p>
 </aside>
 <div id="map">
 <div class="tagy" id="tl">2000</div><div class="tagy" id="tr">2025</div>
@@ -80,7 +80,7 @@ const NB=[['#e6a700','On former cropland'],['#9bc48a','On former grass/shrub'],[
 const legend=(t,rows)=>{document.getElementById('legT').textContent=t;document.getElementById('leg').innerHTML=rows.map(([c,l])=>`<li><i style="background:${c}"></i>${l}</li>`).join('')};
 const map=L.map('map',{zoomAnimation:false,zoomControl:false,zoomSnap:0.25,minZoom:9,maxZoom:16});
 L.control.zoom({position:'bottomright'}).addTo(map);L.control.scale({position:'bottomleft',imperial:false}).addTo(map);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap contributors © CARTO'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Basemap © Esri, HERE, Garmin, © OpenStreetMap contributors'}).addTo(map);
 let op=0.85;
 const o00=L.imageOverlay('data/cavite_2000.png',B,{opacity:op}).addTo(map);
 const o25=L.imageOverlay('data/cavite_2025.png',B,{opacity:op}).addTo(map);
