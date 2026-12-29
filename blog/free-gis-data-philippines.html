@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 free datasets every Philippine LGU planner should know | Ruchelle Elaine Gonzaga</title>
+<meta name="description" content="Free and open GIS datasets for Philippine planning: hazard maps, boundaries, satellite imagery, population, land cover and roads.">
+<meta property="og:title" content="7 free datasets every Philippine LGU planner should know">
+<meta property="og:description" content="Free and open GIS datasets for Philippine planning: hazard maps, boundaries, satellite imagery, population, land cover and roads.">
+<meta property="og:image" content="../assets/maps/taytay-study-area.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1626);--ink:light-dark(#12233a,#e8eef7);--mute:light-dark(#4a5d75,#a7b8cc);--deep:#0f2f57;--sea:light-dark(#e4eef9,#132a45);--acc:#ff6b4a;--line:light-dark(#d3e0ee,#233d5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+nav{background:var(--deep);color:#fff}nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Sora,Inter,sans-serif;font-size:18px;margin-right:auto}nav a{color:#fff;text-decoration:none;opacity:.9;font-size:15px}@media(max-width:480px){nav .w{gap:12px}nav a[href$="#contact"]{display:none}}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(30px,5vw,42px);line-height:1.1;margin:40px 0 12px}
+h2{font-family:Sora,Inter,sans-serif;font-size:24px;line-height:1.2;margin:36px 0 10px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:24px}
+figure{margin:28px 0}figure img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+a{color:inherit}ul,ol{padding-left:22px}li{margin:6px 0}
+.cta{background:var(--sea);border-radius:12px;padding:20px 24px;margin:40px 0}
+.note{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin:40px 0 60px}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Ruchelle Gonzaga</b><a href="../index.html#blog">All posts</a><a href="../index.html#contact">Work with me</a></div></nav>
+<article class="w">
+<h1>7 free datasets every Philippine LGU planner should know</h1>
+<div class="meta">January 2027 · 2 min read</div>
+<p>Many LGUs think good maps need expensive data. Most of what you need for a CLUP, a DRRM plan or a climate action plan is free. These are the datasets I use most.</p>
+<h2>1. UP NOAH hazard maps</h2>
+<p>Flood maps for 5, 25 and 100-year rainfall, plus landslide and storm surge hazard, downloadable as shapefiles per province. A good starting point for exposure analysis. Always cross-check with MGB maps for official use.</p>
+<h2>2. PSA and NAMRIA administrative boundaries</h2>
+<p>Regional, provincial, municipal and barangay boundaries, available through the Humanitarian Data Exchange and geoBoundaries. Everything else gets clipped and summarized by these.</p>
+<h2>3. Landsat</h2>
+<p>Free imagery back to the 1980s at 30 m, ideal for land cover change and surface temperature. Use Collection 2 Level 2 for analysis-ready reflectance and temperature.</p>
+<h2>4. Sentinel-1 and Sentinel-2</h2>
+<p>10 m imagery from the European Copernicus program. Sentinel-2 is great for detailed land cover; Sentinel-1 radar sees through clouds, which makes it the go-to for mapping actual floods during typhoons.</p>
+<h2>5. ESA WorldCover</h2>
+<p>A ready-made 10 m global land cover map. Not perfect at local scale, but a fast first look and a useful source of training labels.</p>
+<h2>6. WorldPop</h2>
+<p>Population estimates on a 100 m grid. Combine it with hazard maps to estimate how many people live in flood zones, or how many each evacuation center serves.</p>
+<h2>7. OpenStreetMap</h2>
+<p>Roads, buildings, schools, health facilities and more, maintained by volunteers. Coverage in Metro Manila is strong; check it against local records in rural areas.</p>
+<h2>Putting them together</h2>
+<p>Google Earth Engine hosts most of the satellite and population data, so you can analyze it without downloading anything. QGIS handles the rest for free. The maps on my site were all made with these sources.</p>
+<div class="cta"><b>Need maps like this for your LGU or project?</b> I take on GIS consulting for hazard, land use and climate work. <a href="../index.html#contact">Get in touch</a>.</div>
+<p class="note">Independent portfolio work from public data, for illustration only, not official maps. See the <a href="../index.html#disclaimer">disclaimer and data credits</a>.</p>
+</article>
+</body>
+</html>

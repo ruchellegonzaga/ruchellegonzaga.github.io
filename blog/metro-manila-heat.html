@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Metro Manila runs hottest, mapped with free Landsat data | Ruchelle Elaine Gonzaga</title>
+<meta name="description" content="How I mapped dry-season land surface temperature across the 17 NCR cities with Landsat 8/9 and Google Earth Engine, and what greener land does to it.">
+<meta property="og:title" content="Where Metro Manila runs hottest, mapped with free Landsat data">
+<meta property="og:description" content="How I mapped dry-season land surface temperature across the 17 NCR cities with Landsat 8/9 and Google Earth Engine, and what greener land does to it.">
+<meta property="og:image" content="../assets/maps/metro-manila-heat.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1626);--ink:light-dark(#12233a,#e8eef7);--mute:light-dark(#4a5d75,#a7b8cc);--deep:#0f2f57;--sea:light-dark(#e4eef9,#132a45);--acc:#ff6b4a;--line:light-dark(#d3e0ee,#233d5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+nav{background:var(--deep);color:#fff}nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Sora,Inter,sans-serif;font-size:18px;margin-right:auto}nav a{color:#fff;text-decoration:none;opacity:.9;font-size:15px}@media(max-width:480px){nav .w{gap:12px}nav a[href$="#contact"]{display:none}}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(30px,5vw,42px);line-height:1.1;margin:40px 0 12px}
+h2{font-family:Sora,Inter,sans-serif;font-size:24px;line-height:1.2;margin:36px 0 10px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:24px}
+figure{margin:28px 0}figure img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+a{color:inherit}ul,ol{padding-left:22px}li{margin:6px 0}
+.cta{background:var(--sea);border-radius:12px;padding:20px 24px;margin:40px 0}
+.note{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin:40px 0 60px}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Ruchelle Gonzaga</b><a href="../index.html#blog">All posts</a><a href="../index.html#contact">Work with me</a></div></nav>
+<article class="w">
+<h1>Where Metro Manila runs hottest, mapped with free Landsat data</h1>
+<div class="meta">January 2027 · 2 min read</div>
+<p>Every summer we feel the city heat up, but which parts of Metro Manila actually run hottest? I used free Landsat 8 and 9 satellite data to find out, city by city.</p>
+<figure><img src="../assets/maps/metro-manila-heat.jpg" alt="Map of land surface temperature across Metro Manila"><figcaption>Median land surface temperature, March to May, 2024 to 2026.</figcaption></figure>
+<h2>What I measured</h2>
+<p>Landsat's thermal band records <b>land surface temperature</b>: how hot roofs, roads and ground get, not the air temperature in the weather report. Surfaces in the dry season easily pass 50°C, so the numbers look high, but they are the right measure for finding urban hot spots.</p>
+<h2>How I did it</h2>
+<ol><li>Collected every Landsat 8/9 scene over NCR from March to May of 2024, 2025 and 2026 with less than 40% cloud.</li>
+<li>Masked clouds and their shadows, converted the thermal band to °C and took the median of all clear observations.</li>
+<li>Calculated greenness (NDVI) from the same scenes and removed water so rivers and the bay don't pull averages down.</li>
+<li>Averaged the results for each of the 17 cities and compared temperature with greenness.</li></ol>
+<p>All of this runs in Google Earth Engine in a few minutes, with no downloads until the final maps.</p>
+<h2>What came out</h2>
+<ul><li><b>Caloocan</b> had the hottest average surface (51.5°C), followed by Marikina and San Juan.</li>
+<li><b>Muntinlupa</b> was the coolest (45.9°C).</li>
+<li>About <b>16% of NCR's land</b> reaches 50°C or more in the dry season.</li>
+<li>Greener land runs cooler: across the region, every 0.1 rise in NDVI meant roughly 1.3°C lower surface temperature (r = −0.54).</li></ul>
+<h2>Why it matters for planning</h2>
+<p>A heat map like this shows where tree planting, cool roofs or green space would do the most good, and which barangays need priority during heat advisories. The same workflow can be run for any city in the Philippines and repeated each year to track change.</p>
+<div class="cta"><b>Need maps like this for your LGU or project?</b> I take on GIS consulting for hazard, land use and climate work. <a href="../index.html#contact">Get in touch</a>.</div>
+<p class="note">Independent portfolio work from public data, for illustration only, not official maps. See the <a href="../index.html#disclaimer">disclaimer and data credits</a>.</p>
+</article>
+</body>
+</html>

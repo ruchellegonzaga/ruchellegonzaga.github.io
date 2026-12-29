@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cavite: how much farmland became subdivisions in 25 years | Ruchelle Elaine Gonzaga</title>
+<meta name="description" content="A land cover change study of the northern Cavite growth corridor from 2000 to 2025 using Landsat, random forest classification and Google Earth Engine.">
+<meta property="og:title" content="Cavite: how much farmland became subdivisions in 25 years">
+<meta property="og:description" content="A land cover change study of the northern Cavite growth corridor from 2000 to 2025 using Landsat, random forest classification and Google Earth Engine.">
+<meta property="og:image" content="../assets/maps/cavite-landcover.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1626);--ink:light-dark(#12233a,#e8eef7);--mute:light-dark(#4a5d75,#a7b8cc);--deep:#0f2f57;--sea:light-dark(#e4eef9,#132a45);--acc:#ff6b4a;--line:light-dark(#d3e0ee,#233d5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+nav{background:var(--deep);color:#fff}nav .w{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Sora,Inter,sans-serif;font-size:18px;margin-right:auto}nav a{color:#fff;text-decoration:none;opacity:.9;font-size:15px}@media(max-width:480px){nav .w{gap:12px}nav a[href$="#contact"]{display:none}}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+h1{font-family:Sora,Inter,sans-serif;font-size:clamp(30px,5vw,42px);line-height:1.1;margin:40px 0 12px}
+h2{font-family:Sora,Inter,sans-serif;font-size:24px;line-height:1.2;margin:36px 0 10px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:24px}
+figure{margin:28px 0}figure img{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+a{color:inherit}ul,ol{padding-left:22px}li{margin:6px 0}
+.cta{background:var(--sea);border-radius:12px;padding:20px 24px;margin:40px 0}
+.note{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin:40px 0 60px}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Ruchelle Gonzaga</b><a href="../index.html#blog">All posts</a><a href="../index.html#contact">Work with me</a></div></nav>
+<article class="w">
+<h1>Cavite: how much farmland became subdivisions in 25 years</h1>
+<div class="meta">January 2027 · 2 min read</div>
+<p>Anyone who drives through Imus, Dasmariñas or General Trias has seen rice fields turn into subdivisions. I wanted to put numbers on it, so I mapped land cover across ten northern Cavite cities and municipalities for 2000, 2010 and 2025.</p>
+<figure><img src="../assets/maps/cavite-landcover.jpg" alt="Land cover in 2000 and 2025 and change map for the Cavite growth corridor"><figcaption>Land cover in 2000 and 2025, and what new built-up land replaced.</figcaption></figure>
+<h2>The approach</h2>
+<p>I built cloud-free dry-season Landsat composites for each year and classified them into five classes (built-up, cropland, grass/shrub, tree cover and water) with a random forest model in Google Earth Engine.</p>
+<p>The tricky part with older years is training data: you can't go back to 2000 and collect field points. Instead I took labels from ESA WorldCover and kept only the pixels that the JRC Global Human Settlement Layer shows as unchanged at that time, either already built or never built. I also treated built-up land as permanent, so pixels can't flip back from built-up to farmland between years.</p>
+<h2>What changed</h2>
+<ul><li>Built-up area <b>almost doubled</b>, from about 7,400 ha to 14,200 ha.</li>
+<li>Cropland fell by <b>41%</b>, from about 11,100 ha to 6,600 ha.</li>
+<li><b>45%</b> of all new built-up land had been cropland in 2000.</li>
+<li>General Trias, Bacoor, Imus and Dasmariñas each added about 1,100 to 1,600 ha of built-up land.</li></ul>
+<h2>Why it matters</h2>
+<p>Numbers like these feed directly into Comprehensive Land Use Plan updates: how much agricultural land is left, where growth is heading, and whether zoning matches what is happening on the ground. Food security, drainage and flood risk all change when farmland is paved over.</p>
+<div class="cta"><b>Need maps like this for your LGU or project?</b> I take on GIS consulting for hazard, land use and climate work. <a href="../index.html#contact">Get in touch</a>.</div>
+<p class="note">Independent portfolio work from public data, for illustration only, not official maps. See the <a href="../index.html#disclaimer">disclaimer and data credits</a>.</p>
+</article>
+</body>
+</html>
